@@ -5,15 +5,15 @@
 | | |
 |---|---|
 | Started with | $50.00 |
-| Worth now | **$24.73** |
+| Worth now | **$24.70** |
 | Saved (profit set aside, never traded) | **$1.36** |
-| Total profit (if sold now) | **-$25.27** (-50.54%) |
+| Total profit (if sold now) | **-$25.30** (-50.60%) |
 | Profit today (from sells, UTC) | **+$0.76** |
 | Average per day | -$0.36 |
 | Wins / safety exits | 89 / 18 |
 | Right now | holding BTC (bought for $23.41) |
-| BTC price | $46,172.15 |
-| Updated | 2026-12-06 18:35 UTC (every hour + every trade) |
+| BTC price | $46,111.50 |
+| Updated | 2026-12-06 19:35 UTC (every hour + every trade) |
 
 ## Profit per day (from sells, UTC)
 
