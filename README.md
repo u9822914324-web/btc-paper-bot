@@ -12,8 +12,8 @@
 | Average per day | -$0.34 |
 | Wins / safety exits | 102 / 19 |
 | Right now | waiting to buy |
-| BTC price | $46,199.50 |
-| Updated | 2026-12-11 14:36 UTC (every hour + every trade) |
+| BTC price | $46,405.99 |
+| Updated | 2026-12-11 15:37 UTC (every hour + every trade) |
 
 ## Profit per day (from sells, UTC)
 
