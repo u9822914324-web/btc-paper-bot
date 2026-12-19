@@ -12,8 +12,8 @@
 | Average per day | -$0.31 |
 | Wins / safety exits | 114 / 20 |
 | Right now | holding BTC (bought for $23.06) |
-| BTC price | $47,311.81 |
-| Updated | 2026-12-19 14:20 UTC (every hour + every trade) |
+| BTC price | $47,315.47 |
+| Updated | 2026-12-19 15:20 UTC (every hour + every trade) |
 
 ## Profit per day (from sells, UTC)
 
